@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arabian Palace | Authentic Mandhi & Al Faham, Edappally</title>
+  <meta name="description" content="Savor the finest authentic Kuzhimandhi and charcoal-grilled Al Faham in Kochi. Located in Edappally, Kochi. Timings: 12noon – 12midnight.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header id="header">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <!-- Elegant Golden Arabic Arch Icon -->
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M16 2C16 2 24 8 24 16C24 24 16 30 16 30C16 30 8 24 8 16C8 8 16 2 16 2Z" fill="url(#goldGrad)" stroke="#d4af37" stroke-width="1.5"/>
+          <path d="M16 5C16 5 21 10 21 16C21 22 16 27 16 27C16 27 11 22 11 16C11 10 16 5 16 5Z" fill="#062413" stroke="#d4af37" stroke-width="1"/>
+          <circle cx="16" cy="16" r="2" fill="#d4af37"/>
+          <defs>
+            <linearGradient id="goldGrad" x1="8" y1="2" x2="24" y2="30" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#f3e5ab"/>
+              <stop offset="50%" stop-color="#d4af37"/>
+              <stop offset="100%" stop-color="#aa8c2c"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <span class="logo-text gold-text">Arabian Palace</span>
+      </a>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#info" class="nav-link">Timings & Contact</a></li>
+        <li><a href="#location" class="nav-link">Location</a></li>
+      </ul>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <img src="images/restaurant_exterior.png" alt="Arabian Palace Exterior" class="hero-bg">
+    <div class="hero-content">
+      <svg class="hero-ornament" viewBox="0 0 100 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0 10h35l5-5 5 5 5-5 5 5 5-5 5 5h35" stroke="#d4af37" stroke-width="1.5" stroke-linecap="round"/>
+        <circle cx="50" cy="10" r="3" fill="#d4af37"/>
+      </svg>
+      <p class="hero-subtitle">Welcome to Arabian Palace, Edappally</p>
+      <h1 class="hero-title gold-text">Experience the True Flavors of Yemen</h1>
+      <p class="hero-desc">Indulge in our famous slow-cooked Kuzhimandhi and smoky flame-grilled Al Faham chicken, crafted with authentic spices and cooked to perfection.</p>
+      <div class="btn-group">
+        <a href="#menu" class="btn btn-primary">Explore Menu</a>
+        <a href="tel:+914844022223" class="btn btn-secondary">Order Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="about-grid">
+      <div class="about-img-container">
+        <img src="images/restaurant_exterior.png" alt="Arabian Palace Dining Ambiance" class="about-img">
+      </div>
+      <div class="about-text">
+        <p class="section-subtitle">Our Heritage</p>
+        <h2 class="section-title gold-text">A Taste of Royal Arabia</h2>
+        <h3>Traditional Kuzhimandhi Preparation in the Heart of Edappally</h3>
+        <p>At Arabian Palace, we preserve the age-old tradition of underground pit cooking. Our signature Mandhi rice and meat are cooked slowly under hot embers, locking in natural juices and infusing the dish with an unmistakable smokiness.</p>
+        <p>Every plate is served with our legendary signature garlic paste (mayonnaise) and spicy tomato salsa to give you an unparalleled dining experience.</p>
+        
+        <div class="features">
+          <div class="feature-item">
+            <div class="feature-icon">❖</div>
+            <div>
+              <div class="feature-title">Authentic Spices</div>
+              <div class="feature-desc">Spices imported directly from Hadhramaut, Yemen.</div>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">❖</div>
+            <div>
+              <div class="feature-title">Tender Meat</div>
+              <div class="feature-desc">Perfectly marinated meat that slides right off the bone.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu">
+    <div class="section-header">
+      <p class="section-subtitle">Exquisite Selection</p>
+      <h2 class="section-title gold-text">Our Menu</h2>
+    </div>
+
+    <div class="menu-tabs">
+      <button class="tab-btn active" data-category="all">All Items</button>
+      <button class="tab-btn" data-category="mandhi">Mandhi</button>
+      <button class="tab-btn" data-category="alfaham">Al Faham</button>
+    </div>
+
+    <div class="menu-grid" id="menu-grid">
+      
+      <!-- Chicken Mandhi -->
+      <div class="menu-card" data-category="mandhi">
+        <span class="menu-tag">Best Seller</span>
+        <div class="menu-img-wrap">
+          <img src="images/chicken_mandhi.png" alt="Chicken Mandhi" class="menu-card-img">
+        </div>
+        <div class="menu-card-content">
+          <div class="menu-item-header">
+            <h3 class="menu-item-title">Chicken Mandhi</h3>
+          </div>
+          <p class="menu-item-desc">Aromatic, long-grain Basmati rice slow-cooked in our underground clay pit, served with roasted golden-brown chicken, rich garlic paste, and fresh tomato salsa.</p>
+          <div class="price-container">
+            <div class="price-tag">
+              <span class="price-label">Full</span>
+              <span class="price-value">₹650</span>
+            </div>
+            <div class="price-tag">
+              <span class="price-label">Half</span>
+              <span class="price-value">₹350</span>
+            </div>
+            <div class="price-tag">
+              <span class="price-label">Quarter</span>
+              <span class="price-value">₹180</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Spicy Mandhi -->
+      <div class="menu-card" data-category="mandhi">
+        <span class="menu-tag">Spicy</span>
+        <div class="menu-img-wrap">
+          <img src="images/spicy_mandhi.png" alt="Spicy Mandhi" class="menu-card-img">
+        </div>
+        <div class="menu-card-content">
+          <div class="menu-item-header">
+            <h3 class="menu-item-title">Spicy Mandhi</h3>
+          </div>
+          <p class="menu-item-desc">For the spice lovers! Fragrant spiced rice served with chicken loaded with a fiery local spice blend, and served with side chutneys.</p>
+          <div class="price-container">
+            <div class="price-tag">
+              <span class="price-label">Full</span>
+              <span class="price-value">₹720</span>
+            </div>
+            <div class="price-tag">
+              <span class="price-label">Half</span>
+              <span class="price-value">₹400</span>
+            </div>
+            <div class="price-tag">
+              <span class="price-label">Quarter</span>
+              <span class="price-value">₹200</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Al Faham Mandhi -->
+      <div class="menu-card" data-category="mandhi">
+        <span class="menu-tag">Flame Grilled</span>
+        <div class="menu-img-wrap">
+          <img src="images/alfaham_mandhi.png" alt="Al Faham Mandhi" class="menu-card-img">
+        </div>
+        <div class="menu-card-content">
+          <div class="menu-item-header">
+            <h3 class="menu-item-title">Al Faham Mandhi</h3>
+          </div>
+          <p class="menu-item-desc">Perfect combination of coal-grilled smoky Al Faham chicken leg quarters served over a mountain of delicious Mandhi rice.</p>
+          <div class="price-container">
+            <div class="price-tag">
+              <span class="price-label">Full</span>
+              <span class="price-value">₹750</span>
+            </div>
+            <div class="price-tag">
+              <span class="price-label">Half</span>
+              <span class="price-value">₹400</span>
+            </div>
+            <div class="price-tag">
+              <span class="price-label">Quarter</span>
+              <span class="price-value">₹200</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Beef Mandhi -->
+      <div class="menu-card" data-category="mandhi">
+        <span class="menu-tag">Signature</span>
+        <div class="menu-img-wrap">
+          <img src="images/beef_mandhi.jpg" alt="Beef Mandhi" class="menu-card-img">
+        </div>
+        <div class="menu-card-content">
+          <div class="menu-item-header">
+            <h3 class="menu-item-title">Beef Mandhi</h3>
+          </div>
+          <p class="menu-item-desc">Slow-cooked, extremely tender beef cuts that glide off the bone, served over aromatic basmati rice and signature sauces.</p>
+          <div class="price-container">
+            <div class="price-tag" style="flex: 2;">
+              <span class="price-label">Full</span>
+              <span class="price-value">₹580</span>
+            </div>
+            <div class="price-tag" style="flex: 2;">
+              <span class="price-label">Half</span>
+              <span class="price-value">₹490</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Chicken Alfaham -->
+      <div class="menu-card" data-category="alfaham">
+        <span class="menu-tag">Charcoal</span>
+        <div class="menu-img-wrap">
+          <img src="images/alfaham_mandhi.png" alt="Chicken Alfaham" class="menu-card-img">
+        </div>
+        <div class="menu-card-content">
+          <div class="menu-item-header">
+            <h3 class="menu-item-title">Chicken Alfaham</h3>
+          </div>
+          <p class="menu-item-desc">Juicy chicken marinated in Arabic herbs and spices, slow-grilled over open charcoal pits. Served with salad and kubboos.</p>
+          <div class="price-container">
+            <div class="price-tag">
+              <span class="price-label">Full</span>
+              <span class="price-value">₹500</span>
+            </div>
+            <div class="price-tag">
+              <span class="price-label">Half</span>
+              <span class="price-value">₹250</span>
+            </div>
+            <div class="price-tag">
+              <span class="price-label">Quarter</span>
+              <span class="price-value">₹140</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Info Cards Section -->
+  <div class="info-section" id="info">
+    <div class="info-grid">
+      <!-- Timings -->
+      <div class="info-card">
+        <div class="info-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polyline points="12 6 12 12 16 14"></polyline>
+          </svg>
+        </div>
+        <h3>Timings</h3>
+        <p>Open Daily<br><strong>12:00 Noon – 12:00 Midnight</strong></p>
+        <p style="margin-top: 10px; font-size: 0.85rem; color: var(--gold);">Perfect for lunch, dinner, and late-night cravings.</p>
+      </div>
+
+      <!-- Contact -->
+      <div class="info-card">
+        <div class="info-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+        </div>
+        <h3>Call Us</h3>
+        <p>Table bookings & delivery orders:<br><strong>+91 484 402 2223</strong></p>
+        <div class="info-btn">
+          <a href="tel:+914844022223" class="info-link">Click to Call</a>
+        </div>
+      </div>
+
+      <!-- Address -->
+      <div class="info-card">
+        <div class="info-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+        </div>
+        <h3>Address</h3>
+        <p>4/48-AA 1, Marottichuvadu Road,<br>Edappally, Kochi, Kerala 682024</p>
+        <div class="info-btn">
+          <a href="https://maps.app.goo.gl/ajXfA68v6yyNHtSs8" target="_blank" class="info-link">Get Directions</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Location Map Section -->
+  <section id="location" style="padding-top: 4rem;">
+    <div class="section-header">
+      <p class="section-subtitle">Find Us</p>
+      <h2 class="section-title gold-text">Our Location</h2>
+    </div>
+    
+    <div class="map-container">
+      <iframe class="map-iframe" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3928.665972412852!2d76.3148!3d10.027!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b080c3d9a9ef22b%3A0x647c0a87612f00a4!2sArabian%20Palace!5e0!3m2!1sen!2sin!4v1719515000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section class="reviews-section">
+    <div class="section-header">
+      <p class="section-subtitle">What Our Guests Say</p>
+      <h2 class="section-title gold-text">Guest Reviews</h2>
+    </div>
+    
+    <div class="reviews-carousel">
+      <div class="review-slide active">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"The Chicken Mandhi is simply delicious. Extremely aromatic rice and the chicken is incredibly soft. Their garlic mayo paste is legendary."</p>
+        <p class="review-author">- Sourav K. G.</p>
+      </div>
+      <div class="review-slide">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Best Beef Mandhi I've had in Kochi! The beef is cooked beautifully, so tender and falls off the bone. Highly recommend this spot in Edappally."</p>
+        <p class="review-author">- Anjali Nair</p>
+      </div>
+      <div class="review-slide">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Excellent Al Faham Mandhi and great ambiance. The smoky coal flavor on the chicken matches perfectly with their rice."</p>
+        <p class="review-author">- Mohammed F.</p>
+      </div>
+    </div>
+    <div class="carousel-dots" id="carousel-dots">
+      <button class="carousel-dot active"></button>
+      <button class="carousel-dot"></button>
+      <button class="carousel-dot"></button>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3 class="gold-text">Arabian Palace</h3>
+        <p>Serving premium Yemeni Mandhi and flame-grilled Al Faham in Kochi. Experience authentic flavors, cooked slowly with imported spices in traditional clay ovens.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#info">Timings & Contact</a></li>
+          <li><a href="#location">Location</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact Detail</h4>
+        <p><strong>Address:</strong> 4/48-AA 1, Marottichuvadu Road, Edappally, Kochi</p>
+        <p><strong>Phone:</strong> <a href="tel:+914844022223">+91 484 402 2223</a></p>
+        <p><strong>Timings:</strong> 12:00 PM – 12:00 AM</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Arabian Palace. All Rights Reserved. Crafted with love in Kochi.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
